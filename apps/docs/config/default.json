@@ -1,0 +1,15 @@
+{
+  "basePath": "/amazonic-beauty-como/docs",
+  "siteUrl": "https://freela-mgmt.github.io",
+  "infra": {
+    "config": {
+      "provider": "json"
+    },
+    "cms": {
+      "provider": "json",
+      "json": {
+        "locale": "en-US"
+      }
+    }
+  }
+}

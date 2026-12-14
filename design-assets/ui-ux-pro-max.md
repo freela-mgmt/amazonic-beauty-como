@@ -1,0 +1,3 @@
+# UI/UX Pro Max adoption
+
+Query: `beauty studio eyelash skincare contact --design-system -f markdown`. The returned pink/lavender palette, Playfair Display heading family and Inter body family are adopted exactly. Local normal font weights and OFL licenses are retained. Structural pattern, spacing, radii, responsive hierarchy and motion remain `reference_owned` under the Marsea blueprint; the generic testimonial funnel is not adopted and creates no invented reviews. Header/hero caption surfaces use palette-backed contrast protection. The large identity size is fitted using actual Playfair glyph metrics, preserving the source wordmark box rather than stretching text.

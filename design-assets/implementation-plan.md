@@ -1,0 +1,3 @@
+# Implementation plan
+
+T0 static web and documentation. Independent Marsea composition; reuse infrastructure only. Verified Italian CMS passes through domain port, Zod JSON adapter, factory and ConfigManager. Swiper is isolated behind a replaceable slider port and configured factory. Native pointer/clip layers remain scoped to their components and clean up listeners/frames. The original contact form becomes direct WhatsApp contact in the same framed composition. Footer location typography avoids inventing a building or unlicensed premises illustration. Build/export, desktop/mobile visual/function/motion/media/fidelity review and Lighthouse precede publication under freela-mgmt. Optional tests/lint/coverage/Storybook remain off.

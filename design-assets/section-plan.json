@@ -1,0 +1,190 @@
+{
+  "creationMode": "segment-catalog",
+  "origin": "default",
+  "segment": "clinica-de-estetica",
+  "version": "v1",
+  "sections": [
+    {
+      "review_id": "hero",
+      "original_prompt": "Criar abertura editorial ampla para clínica de estética, com retrato ou ambiente real autorizado e proposta objetiva de avaliação e procedimentos estéticos confirmados. A mídia ocupa a área de abertura, com espaço reservado para leitura e CTA “Solicitar avaliação”. Priorizar credibilidade e orientação, sem encenar clientes/pacientes nem prometer resultados.",
+      "original_motion": {
+        "pattern": "single-image-reveal",
+        "purpose": "Revelar uma única vez a imagem com opacidade e deslocamento de até 8px em 240ms; título e CTA permanecem visíveis.",
+        "prompt": "Revelar uma única vez a imagem com opacidade e deslocamento de até 8px em 240ms; título e CTA permanecem visíveis. Não criar loop decorativo.",
+        "tools": [
+          "CSS / HTML nativo"
+        ],
+        "parameters": {
+          "duration_ms": 240,
+          "easing": "cubic-bezier(0.23, 1, 0.32, 1)",
+          "autoplay": false,
+          "loop": false
+        },
+        "mobile": "Preservar leitura e alvos de toque; adaptar a coluna ao espaço disponível.",
+        "reduced_motion": "Remover deslocamentos; manter conteúdo visível e feedback curto de cor/opacidade."
+      },
+      "decision": "adapt",
+      "reason": "Verified business facts and measured reference composition govern this section. No unsupported clinical claims, staff photos or current prices.",
+      "final_composition": "hero",
+      "blueprint": "research/reference-engineering/marsea-20261214/blueprint.json",
+      "motion_authority": "reference_owned",
+      "mobile": "Use the measured mobile composition and reduced-motion fallback."
+    },
+    {
+      "review_id": "services",
+      "original_prompt": "Organizar a oferta de clínica de estética por procedimentos, indicação e cuidados apresentados pela equipe, usando somente categorias confirmadas. Usar painéis com mídia pertinente e títulos curtos, conduzindo à oferta detalhada. Contexto do segmento: avaliação e procedimentos estéticos confirmados.",
+      "original_motion": {
+        "pattern": "once-per-section-reveal",
+        "purpose": "Revelar o contêiner visual uma vez com opacidade e até 8px em 240ms; manter todos os links ativos.",
+        "prompt": "Revelar o contêiner visual uma vez com opacidade e até 8px em 240ms; manter todos os links ativos.",
+        "tools": [
+          "CSS / HTML nativo"
+        ],
+        "parameters": {
+          "duration_ms": 240,
+          "easing": "cubic-bezier(0.23, 1, 0.32, 1)",
+          "autoplay": false,
+          "loop": false
+        },
+        "mobile": "Preservar leitura e alvos de toque; adaptar a coluna ao espaço disponível.",
+        "reduced_motion": "Remover deslocamentos; manter conteúdo visível e feedback curto de cor/opacidade."
+      },
+      "decision": "adapt",
+      "reason": "Verified business facts and measured reference composition govern this section. No unsupported clinical claims, staff photos or current prices.",
+      "final_composition": "treatments and enquiry-topics",
+      "blueprint": "research/reference-engineering/marsea-20261214/blueprint.json",
+      "motion_authority": "reference_owned",
+      "mobile": "Use the measured mobile composition and reduced-motion fallback."
+    },
+    {
+      "review_id": "team",
+      "original_prompt": "Apresentar equipe de clínica de estética em texto factual e retratos/imagens autorizados, relacionados a avaliação e procedimentos estéticos confirmados. Trabalhar composição ampla com espaço para uma história curta e verificável. Sem inventar história, formação, certificações, anos de atuação ou abordagem.",
+      "original_motion": {
+        "pattern": "image-reveal",
+        "purpose": "Revelar somente o bloco de imagem uma vez, com opacidade e deslocamento de até 8px em 240ms; texto e nomes ficam estáticos.",
+        "prompt": "Revelar somente o bloco de imagem uma vez, com opacidade e deslocamento de até 8px em 240ms; texto e nomes ficam estáticos.",
+        "tools": [
+          "CSS / HTML nativo"
+        ],
+        "parameters": {
+          "duration_ms": 240,
+          "easing": "cubic-bezier(0.23, 1, 0.32, 1)",
+          "autoplay": false,
+          "loop": false
+        },
+        "mobile": "Preservar leitura e alvos de toque; adaptar a coluna ao espaço disponível.",
+        "reduced_motion": "Remover deslocamentos; manter conteúdo visível e feedback curto de cor/opacidade."
+      },
+      "decision": "adapt",
+      "reason": "Verified business facts and measured reference composition govern this section. No unsupported clinical claims, staff photos or current prices.",
+      "final_composition": "practitioner",
+      "blueprint": "research/reference-engineering/marsea-20261214/blueprint.json",
+      "motion_authority": "reference_owned",
+      "mobile": "Use the measured mobile composition and reduced-motion fallback."
+    },
+    {
+      "review_id": "approach",
+      "original_prompt": "Apresentar abordagem e cuidado de clínica de estética em texto factual e retratos/imagens autorizados, relacionados a avaliação e procedimentos estéticos confirmados. Trabalhar composição ampla com espaço para uma história curta e verificável. Sem inventar história, formação, certificações, anos de atuação ou abordagem.",
+      "original_motion": {
+        "pattern": "image-reveal",
+        "purpose": "Revelar somente o bloco de imagem uma vez, com opacidade e deslocamento de até 8px em 240ms; texto e nomes ficam estáticos.",
+        "prompt": "Revelar somente o bloco de imagem uma vez, com opacidade e deslocamento de até 8px em 240ms; texto e nomes ficam estáticos.",
+        "tools": [
+          "CSS / HTML nativo"
+        ],
+        "parameters": {
+          "duration_ms": 240,
+          "easing": "cubic-bezier(0.23, 1, 0.32, 1)",
+          "autoplay": false,
+          "loop": false
+        },
+        "mobile": "Preservar leitura e alvos de toque; adaptar a coluna ao espaço disponível.",
+        "reduced_motion": "Remover deslocamentos; manter conteúdo visível e feedback curto de cor/opacidade."
+      },
+      "decision": "adapt",
+      "reason": "Verified business facts and measured reference composition govern this section. No unsupported clinical claims, staff photos or current prices.",
+      "final_composition": "approach",
+      "blueprint": "research/reference-engineering/marsea-20261214/blueprint.json",
+      "motion_authority": "reference_owned",
+      "mobile": "Use the measured mobile composition and reduced-motion fallback."
+    },
+    {
+      "review_id": "experience",
+      "original_prompt": "Apresentar ambiente e experiência relacionado a avaliação e procedimentos estéticos confirmados de clínica de estética, usando detalhes reais, imagens nítidas e legendas com contexto. Alternar imagem ampla e texto curto; não repetir uma hero em cada seção.",
+      "original_motion": {
+        "pattern": "once-per-image-reveal",
+        "purpose": "Revelar um bloco de mídia por vez, uma única vez por visita, com opacidade e até 8px em 240ms.",
+        "prompt": "Revelar um bloco de mídia por vez, uma única vez por visita, com opacidade e até 8px em 240ms. Sem parallax contínuo nem loops adicionais ao vídeo da hero.",
+        "tools": [
+          "CSS / HTML nativo"
+        ],
+        "parameters": {
+          "duration_ms": 240,
+          "easing": "cubic-bezier(0.23, 1, 0.32, 1)",
+          "autoplay": false,
+          "loop": false
+        },
+        "mobile": "Preservar leitura e alvos de toque; adaptar a coluna ao espaço disponível.",
+        "reduced_motion": "Remover deslocamentos; manter conteúdo visível e feedback curto de cor/opacidade."
+      },
+      "decision": "adapt",
+      "reason": "Verified business facts and measured reference composition govern this section. No unsupported clinical claims, staff photos or current prices.",
+      "final_composition": "practitioner photograph slots",
+      "blueprint": "research/reference-engineering/marsea-20261214/blueprint.json",
+      "motion_authority": "reference_owned",
+      "mobile": "Use the measured mobile composition and reduced-motion fallback."
+    },
+    {
+      "review_id": "faq",
+      "original_prompt": "Responder dúvidas práticas antes de solicitar avaliação em clínica de estética, principalmente sobre procedimentos, indicação e cuidados apresentados pela equipe. Usar perguntas pertinentes e respostas confirmadas. Evitar FAQ de preenchimento; manter condições essenciais também próximas da oferta.",
+      "original_motion": {
+        "pattern": "native-accordion",
+        "purpose": "Usar details/summary acessíveis, com expansão imediata e estado claro.",
+        "prompt": "Usar details/summary acessíveis, com expansão imediata e estado claro. Não animar a ação de teclado nem aplicar movimento de entrada ao conteúdo a cada abertura. Feedback de cor pode ser curto.",
+        "tools": [
+          "CSS / HTML nativo"
+        ],
+        "parameters": {
+          "duration_ms": 160,
+          "easing": "cubic-bezier(0.23, 1, 0.32, 1)",
+          "autoplay": false,
+          "loop": false
+        },
+        "mobile": "Preservar leitura e alvos de toque; adaptar a coluna ao espaço disponível.",
+        "reduced_motion": "Remover deslocamentos; manter conteúdo visível e feedback curto de cor/opacidade."
+      },
+      "decision": "adapt",
+      "reason": "Verified business facts and measured reference composition govern this section. No unsupported clinical claims, staff photos or current prices.",
+      "final_composition": "contact clarification copy",
+      "blueprint": "research/reference-engineering/marsea-20261214/blueprint.json",
+      "motion_authority": "reference_owned",
+      "mobile": "Use the measured mobile composition and reduced-motion fallback."
+    },
+    {
+      "review_id": "contact",
+      "original_prompt": "Encerrar o percurso de clínica de estética com o CTA “Solicitar avaliação”, canais reais e informação necessária para prosseguir. Usar WhatsApp apenas validado, e-mail publicado ou telefone/agenda reais. Formulário que armazene dados ou envio de mensagens exige integração própria; na prévia, identificar demonstrações e não simular sucesso.",
+      "original_motion": {
+        "pattern": "button-press",
+        "purpose": "Dar feedback de pressão somente no botão acionado: scale .",
+        "prompt": "Dar feedback de pressão somente no botão acionado: scale .97 em 100ms, retorno em 160ms; sem loop, tremor ou pulsação para chamar atenção.",
+        "tools": [
+          "CSS / HTML nativo"
+        ],
+        "parameters": {
+          "duration_ms": 160,
+          "easing": "cubic-bezier(0.23, 1, 0.32, 1)",
+          "autoplay": false,
+          "loop": false
+        },
+        "mobile": "Preservar leitura e alvos de toque; adaptar a coluna ao espaço disponível.",
+        "reduced_motion": "Remover deslocamentos; manter conteúdo visível e feedback curto de cor/opacidade."
+      },
+      "decision": "adapt",
+      "reason": "Verified business facts and measured reference composition govern this section. No unsupported clinical claims, staff photos or current prices.",
+      "final_composition": "contact",
+      "blueprint": "research/reference-engineering/marsea-20261214/blueprint.json",
+      "motion_authority": "reference_owned",
+      "mobile": "Use the measured mobile composition and reduced-motion fallback."
+    }
+  ]
+}

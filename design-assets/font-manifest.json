@@ -1,0 +1,78 @@
+{
+  "source_css_url": "https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap",
+  "font_faces": [
+    {
+      "family": "Inter",
+      "style": "normal",
+      "weight": "300",
+      "url": "https://fonts.gstatic.com/s/inter/v21/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuOKfMZg.ttf",
+      "file": "inter-300-normal.ttf",
+      "unicode_range": null
+    },
+    {
+      "family": "Inter",
+      "style": "normal",
+      "weight": "400",
+      "url": "https://fonts.gstatic.com/s/inter/v21/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuLyfMZg.ttf",
+      "file": "inter-400-normal.ttf",
+      "unicode_range": null
+    },
+    {
+      "family": "Inter",
+      "style": "normal",
+      "weight": "500",
+      "url": "https://fonts.gstatic.com/s/inter/v21/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuI6fMZg.ttf",
+      "file": "inter-500-normal.ttf",
+      "unicode_range": null
+    },
+    {
+      "family": "Inter",
+      "style": "normal",
+      "weight": "600",
+      "url": "https://fonts.gstatic.com/s/inter/v21/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuGKYMZg.ttf",
+      "file": "inter-600-normal.ttf",
+      "unicode_range": null
+    },
+    {
+      "family": "Inter",
+      "style": "normal",
+      "weight": "700",
+      "url": "https://fonts.gstatic.com/s/inter/v21/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuFuYMZg.ttf",
+      "file": "inter-700-normal.ttf",
+      "unicode_range": null
+    },
+    {
+      "family": "Playfair Display",
+      "style": "normal",
+      "weight": "400",
+      "url": "https://fonts.gstatic.com/s/playfairdisplay/v40/nuFvD-vYSZviVYUb_rj3ij__anPXJzDwcbmjWBN2PKdFvUDQ.ttf",
+      "file": "playfair-display-400-normal.ttf",
+      "unicode_range": null
+    },
+    {
+      "family": "Playfair Display",
+      "style": "normal",
+      "weight": "500",
+      "url": "https://fonts.gstatic.com/s/playfairdisplay/v40/nuFvD-vYSZviVYUb_rj3ij__anPXJzDwcbmjWBN2PKd3vUDQ.ttf",
+      "file": "playfair-display-500-normal.ttf",
+      "unicode_range": null
+    },
+    {
+      "family": "Playfair Display",
+      "style": "normal",
+      "weight": "600",
+      "url": "https://fonts.gstatic.com/s/playfairdisplay/v40/nuFvD-vYSZviVYUb_rj3ij__anPXJzDwcbmjWBN2PKebukDQ.ttf",
+      "file": "playfair-display-600-normal.ttf",
+      "unicode_range": null
+    },
+    {
+      "family": "Playfair Display",
+      "style": "normal",
+      "weight": "700",
+      "url": "https://fonts.gstatic.com/s/playfairdisplay/v40/nuFvD-vYSZviVYUb_rj3ij__anPXJzDwcbmjWBN2PKeiukDQ.ttf",
+      "file": "playfair-display-700-normal.ttf",
+      "unicode_range": null
+    }
+  ],
+  "license": "SIL Open Font License; exact license files saved per family"
+}

@@ -1,0 +1,216 @@
+{
+  "meta": {
+    "title": "Amazonic Beauty Como · Proposta di sito",
+    "description": "Una proposta indipendente per lo studio di estetica avanzata in Via Francesco Anzani 17, Como. Ciglia, sopracciglia e contatto diretto."
+  },
+  "brand": {
+    "name": "Amazonic Beauty Como",
+    "wordmark": "AMAZONIC",
+    "subtitle": "BEAUTY COMO",
+    "address": "Via Francesco Anzani 17",
+    "locality": "Como",
+    "postcode": "22100",
+    "country": "Italia",
+    "phone": "+393776964818",
+    "phoneLabel": "+39 377 696 4818",
+    "whatsapp": "https://wa.me/393776964818",
+    "listing": "https://www.treatwell.it/salone/amazonic-beauty-como/",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Amazonic+Beauty+Como+Via+Francesco+Anzani+17"
+  },
+  "nav": {
+    "treatments": "TRATTAMENTI",
+    "studio": "LO STUDIO",
+    "person": "KARLLA",
+    "information": "INFORMAZIONI",
+    "contact": "CONTATTI",
+    "write": "SCRIVICI",
+    "talk": "PARLIAMONE",
+    "menu": "MENU",
+    "close": "CHIUDI",
+    "home": "INIZIO",
+    "needs": "LE TUE RICHIESTE"
+  },
+  "hero": {
+    "description": "Uno studio di estetica avanzata, in Via Francesco Anzani a Como.",
+    "labels": [
+      "ESTETICA AVANZATA",
+      "CIGLIA E SOPRACCIGLIA",
+      "COMO, ITALIA"
+    ],
+    "photo": "8990301"
+  },
+  "intro": {
+    "text": "Ciglia, sopracciglia e cura estetica. Parti da una domanda e scopri con lo studio il trattamento adatto alla tua richiesta.",
+    "action": "CHIEDI INFORMAZIONI"
+  },
+  "treatments": {
+    "title": "I TRATTAMENTI",
+    "action": "PARLA CON LO STUDIO",
+    "items": [
+      {
+        "title": "Extension ciglia",
+        "photo": "5128233",
+        "href": "https://wa.me/393776964818"
+      },
+      {
+        "title": "Brow design",
+        "photo": "7446922",
+        "href": "https://wa.me/393776964818"
+      },
+      {
+        "title": "Laminazione",
+        "photo": "8990301",
+        "href": "https://wa.me/393776964818"
+      },
+      {
+        "title": "Trattamenti viso",
+        "photo": "9475732",
+        "href": "https://wa.me/393776964818"
+      },
+      {
+        "title": "Manicure",
+        "photo": "4677845",
+        "href": "https://wa.me/393776964818"
+      },
+      {
+        "title": "Depilazione",
+        "photo": "6763621",
+        "href": "https://wa.me/393776964818"
+      }
+    ],
+    "note": "Fotografie illustrative. Chiedi allo studio informazioni su trattamenti, disponibilità e prezzi."
+  },
+  "topics": {
+    "title": "DA DOVE VUOI INIZIARE?",
+    "action": "SCRIVI LA TUA RICHIESTA",
+    "items": [
+      {
+        "label": "CIGLIA",
+        "photo": "5128233",
+        "href": "https://wa.me/393776964818"
+      },
+      {
+        "label": "SOPRACCIGLIA",
+        "photo": "7446922",
+        "href": "https://wa.me/393776964818"
+      },
+      {
+        "label": "LAMINAZIONE",
+        "photo": "8990301",
+        "href": "https://wa.me/393776964818"
+      },
+      {
+        "label": "VISO",
+        "photo": "9475732",
+        "href": "https://wa.me/393776964818"
+      },
+      {
+        "label": "CORPO",
+        "photo": "5308660",
+        "href": "https://wa.me/393776964818"
+      },
+      {
+        "label": "MANICURE",
+        "photo": "4677845",
+        "href": "https://wa.me/393776964818"
+      },
+      {
+        "label": "DEPILAZIONE",
+        "photo": "6763621",
+        "href": "https://wa.me/393776964818"
+      },
+      {
+        "label": "DISPONIBILITÀ",
+        "photo": "3736398",
+        "href": "https://wa.me/393776964818"
+      },
+      {
+        "label": "DOVE TROVARCI",
+        "photo": "3736398",
+        "href": "https://www.google.com/maps/search/?api=1&query=Amazonic+Beauty+Como+Via+Francesco+Anzani+17"
+      },
+      {
+        "label": "INFORMAZIONI",
+        "photo": "7010953",
+        "href": "https://wa.me/393776964818"
+      }
+    ]
+  },
+  "practitioner": {
+    "states": [
+      {
+        "eyebrow": "Uno studio, a Como.",
+        "title": "Un momento per prenderti cura di te, a partire dal dialogo.",
+        "action": "SCOPRI LO STUDIO",
+        "href": "https://www.treatwell.it/salone/amazonic-beauty-como/",
+        "photos": [
+          "3736398",
+          "7010953",
+          "5308660"
+        ]
+      },
+      {
+        "eyebrow": "Karlla · Beauty Master",
+        "title": "Extension ciglia e brow design sono al centro della sua presentazione professionale.",
+        "action": "PARLA CON KARLLA",
+        "href": "https://wa.me/393776964818",
+        "photos": [
+          "5128233",
+          "7446922",
+          "9475732"
+        ]
+      }
+    ],
+    "note": "Immagini illustrative: non sono fotografie di Karlla, del suo staff o dei suoi lavori."
+  },
+  "approach": {
+    "title": "INCONTRIAMOCI",
+    "pause": "PAUSA",
+    "resume": "RIPRENDI",
+    "slides": [
+      {
+        "eyebrow": "01",
+        "title": "Ciglia e sopracciglia",
+        "text": "Extension ciglia e brow design sono presentati nei canali professionali dello studio. Scrivi per parlare della tua richiesta.",
+        "photo": "5128233",
+        "background": "33212294",
+        "action": "CHIEDI INFORMAZIONI"
+      },
+      {
+        "eyebrow": "02",
+        "title": "Viso, corpo e cura estetica",
+        "text": "La presentazione pubblica comprende trattamenti viso e corpo, unghie e depilazione. Chiedi allo studio i dettagli aggiornati.",
+        "photo": "7010953",
+        "background": "33212294",
+        "action": "PARLIAMONE"
+      }
+    ]
+  },
+  "contact": {
+    "title": "Una domanda? Partiamo da qui.",
+    "text": "Scrivi direttamente ad Amazonic Beauty Como per conoscere trattamenti, disponibilità, prezzi e modalità di appuntamento.",
+    "action": "APRI WHATSAPP",
+    "call": "CHIAMA LO STUDIO",
+    "map": "INDICAZIONI",
+    "listing": "PRESENTAZIONE PROFESSIONALE",
+    "hoursTitle": "PRIMA DI VENIRE",
+    "hoursText": "Conferma direttamente con lo studio orari e disponibilità. I prezzi non sono indicati in questa proposta.",
+    "locationTitle": "CI TROVI A COMO",
+    "note": "Proposta indipendente di Bruno, non ancora sito ufficiale. Le fotografie sono illustrative e non rappresentano lo studio, lo staff o i risultati dei trattamenti.",
+    "credits": "Fotografie Pexels: Alena Darmel, Nataliya Vaitkevich, Yan Krukau, Polina Tankilevitch, Gustavo Fring, Greta Hoffman, Anna Tarazevich, Engin Akyurt, Leeloo The First e Tima Miroshnichenko."
+  },
+  "ui": {
+    "skip": "Vai al contenuto",
+    "illustrative": "IMMAGINE ILLUSTRATIVA",
+    "previous": "TRATTAMENTO PRECEDENTE",
+    "next": "TRATTAMENTO SUCCESSIVO",
+    "pause": "PAUSA CAROSELLO",
+    "resume": "RIPRENDI CAROSELLO",
+    "previousApproach": "APPROCCIO PRECEDENTE",
+    "nextApproach": "APPROCCIO SUCCESSIVO",
+    "preview": "PROPOSTA INDIPENDENTE",
+    "position": "Trattamento",
+    "navigation": "Navigazione principale",
+    "gallery": "Trattamenti dello studio"
+  }
+}

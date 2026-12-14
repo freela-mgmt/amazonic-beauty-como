@@ -1,0 +1,13 @@
+@font-face{font-family:'Inter';font-style:normal;font-weight:300;font-display:swap;src:url('/amazonic-beauty-como/docs/fonts/inter-300-normal.ttf');}
+@font-face{font-family:'Inter';font-style:normal;font-weight:400;font-display:swap;src:url('/amazonic-beauty-como/docs/fonts/inter-400-normal.ttf');}
+@font-face{font-family:'Inter';font-style:normal;font-weight:500;font-display:swap;src:url('/amazonic-beauty-como/docs/fonts/inter-500-normal.ttf');}
+@font-face{font-family:'Inter';font-style:normal;font-weight:600;font-display:swap;src:url('/amazonic-beauty-como/docs/fonts/inter-600-normal.ttf');}
+@font-face{font-family:'Inter';font-style:normal;font-weight:700;font-display:swap;src:url('/amazonic-beauty-como/docs/fonts/inter-700-normal.ttf');}
+@font-face{font-family:'Playfair Display';font-style:normal;font-weight:400;font-display:swap;src:url('/amazonic-beauty-como/docs/fonts/playfair-display-400-normal.ttf');}
+@font-face{font-family:'Playfair Display';font-style:normal;font-weight:500;font-display:swap;src:url('/amazonic-beauty-como/docs/fonts/playfair-display-500-normal.ttf');}
+@font-face{font-family:'Playfair Display';font-style:normal;font-weight:600;font-display:swap;src:url('/amazonic-beauty-como/docs/fonts/playfair-display-600-normal.ttf');}
+@font-face{font-family:'Playfair Display';font-style:normal;font-weight:700;font-display:swap;src:url('/amazonic-beauty-como/docs/fonts/playfair-display-700-normal.ttf');}
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@layer base{html{@apply scroll-auto;}body{@apply m-0 bg-paper font-body text-ink antialiased;}h1,h2,h3,p{@apply m-0;}a,button,summary{@apply cursor-pointer;}a:focus-visible,button:focus-visible{@apply outline outline-2 outline-offset-4 outline-ring;}::selection{@apply bg-primary text-on-primary;}}
